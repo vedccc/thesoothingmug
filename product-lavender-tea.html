@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lavender Tea | The Soothing Mug</title>
+  <meta name="description" content="Lavender Tea by The Soothing Mug: A soothing, aromatic infusion with delicate floral notes for calm, restful moments. Organic, grown in India, in 10 g boxes and 40 g paper packs.">
+  <meta name="theme-color" content="#2C3A32">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <div class="notice" aria-label="Announcements">
+    <ul class="notice__list" id="notice">
+      <li>Complimentary delivery on orders above ₹999</li>
+      <li>Three teas, each pack drawn with its plant</li>
+      <li>Questions? We reply within two working days</li>
+    </ul>
+  </div>
+
+  <header class="masthead" data-menu="closed">
+    <div class="wrap masthead__row">
+      <a class="brand" href="index.html" aria-label="The Soothing Mug, home">
+        <svg class="brand__mark" aria-hidden="true"><use href="assets/img/logo.svg#mark"/></svg>
+        <svg class="brand__word" aria-hidden="true"><use href="assets/img/logo.svg#wordmark"/></svg>
+      </a>
+
+      <nav class="menu" id="menu" aria-label="Main">
+        <a href="shop.html" aria-current="page">Shop</a>
+        <a href="gifting.html">Gifting</a>
+        <a href="botanicals.html">The botanicals</a>
+        <a href="index.html#ritual">The ritual</a>
+        <a href="story.html">Our story</a>
+      </nav>
+
+      <div class="masthead__tools">
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+        <button class="basket-button" id="basket-open" type="button" aria-haspopup="dialog" aria-label="Open basket, 0 items">
+          <span class="basket-button__word">Basket</span>
+          <svg class="basket-button__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8.5h14l-1 11.5H6L5 8.5Z"/><path d="M9 8.5V7a3 3 0 0 1 6 0v1.5"/></svg>
+          <span class="basket-button__count" id="basket-count">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="band band--tight pdp" data-id="lavender-tea">
+      <div class="wrap">
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><a href="shop.html">Shop</a><span>Lavender Tea</span></nav>
+        <div class="pdp__grid">
+          <div class="pdp__gallery">
+            <figure class="pdp__main product__photo--rose" id="gallery-main">
+              <img src="assets/img/pack-lavender-tea.webp" width="443" height="692" alt="A dusty rose paper pack of Lavender Tea with drawn lavender stems on the front." id="gallery-img">
+            </figure>
+            <div class="pdp__thumbs" role="group" aria-label="More photographs">
+              <button type="button" class="pdp__thumb product__photo--rose" data-src="assets/img/pack-lavender-tea.webp" data-kind="pack" aria-pressed="true"><img src="assets/img/pack-lavender-tea.webp" width="443" height="692" alt="The pack"></button>
+              <button type="button" class="pdp__thumb" data-src="assets/img/boxes.jpg" data-kind="photo" aria-pressed="false"><img src="assets/img/boxes.jpg" width="1254" height="836" alt="The three boxes together"></button>
+              <button type="button" class="pdp__thumb pdp__thumb--sketch" data-src="assets/img/sketch-lavender.svg" data-kind="sketch" aria-pressed="false"><img src="assets/img/sketch-lavender.svg" width="480" height="640" alt="The plant, drawn"></button>
+            </div>
+          </div>
+
+          <div class="pdp__info">
+            <p class="label">Evening · Calm</p>
+            <h1>Lavender Tea</h1>
+            <p class="pdp__latin"><em>Lavandula angustifolia</em> · organic</p>
+            <p class="pdp__price" data-price-out>₹645</p>
+            <p class="pdp__tax">Inclusive of all taxes</p>
+            <p class="pdp__line">A soothing, aromatic infusion with delicate floral notes for calm, restful moments.</p>
+
+            <form class="pdp__buy" id="buy">
+              <fieldset class="sizes">
+                <legend class="label">Choose a size</legend>
+                <label class="size-option">
+                  <input type="radio" name="size" value="lavender-tea-10" data-price="265">
+                  <span><strong>10 g box</strong><small>about 10 cups · ₹265</small></span>
+                </label>
+                <label class="size-option">
+                  <input type="radio" name="size" value="lavender-tea-40" data-price="645" checked>
+                  <span><strong>40 g pack</strong><small>about 40 cups · ₹645</small></span>
+                </label>
+              </fieldset>
+              <div class="pdp__row">
+                <div class="qty" role="group" aria-label="Quantity">
+                  <button type="button" data-qty="-1" aria-label="One fewer">−</button>
+                  <input type="number" id="qty" name="qty" value="1" min="1" max="20" aria-label="Quantity">
+                  <button type="button" data-qty="1" aria-label="One more">+</button>
+                </div>
+                <button class="button pdp__add" type="button" data-add>Add to basket</button>
+              </div>
+            </form>
+
+            <ul class="pdp__notes" role="list">
+              <li><strong>Delivery</strong> Dispatched within two working days. Complimentary above ₹999.</li>
+              <li><strong>Caffeine</strong> None.</li>
+              <li><strong>Best for</strong> The hour after work, when the day needs a line drawn under it.</li>
+            </ul>
+
+            <div class="faq faq--tight">
+              <details open>
+                <summary>How to brew</summary>
+                <p>1 g per cup. Water at 90 to 95 °C, steep for 5 to 7 minutes with a saucer over the mug. Lift the leaves out and drink while it is warm.</p>
+              </details>
+              <details>
+                <summary>What is inside</summary>
+                <p>Organic lavender flowers (Lavandula angustifolia). Nothing else. Origin: India. Fold-top paper pack with a food-safe inner liner, or a 10 g card box.</p>
+              </details>
+              <details>
+                <summary>Delivery and returns</summary>
+                <p>Orders are dispatched within two working days and usually arrive in four to seven. Tea is food, so we cannot take it back once opened, but if a pack arrives damaged we will replace it. <a href="policies.html">Read the policies</a>.</p>
+              </details>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band band--cream senses" aria-label="Aroma, taste and brewing">
+      <ul class="wrap senses__grid" role="list">
+        <li><p class="label">Aroma</p><p>Lavender first, then a cool, almost minty freshness.</p></li>
+        <li><p class="label">Taste</p><p>Pale, perfumed and faintly sweet, with a clean finish.</p></li>
+        <li><p class="label">Ingredients</p><p>Organic lavender flowers (Lavandula angustifolia). Nothing else.</p></li>
+        <li><p class="label">Brewing</p><p>1 g per cup · 90 to 95 °C · 5 to 7 minutes</p></li>
+      </ul>
+    </section>
+
+    <section class="band plant-link" aria-labelledby="plant-link-title">
+      <div class="wrap plant-link__grid">
+        <img src="assets/img/sketch-lavender.svg" width="480" height="640" loading="lazy" alt="">
+        <div class="range__text">
+          <p class="label">The botanical</p>
+          <h2 id="plant-link-title">Lavandula angustifolia</h2>
+          <p>The hour after work, when the day needs a line drawn under it. Read how people first came to drink it, and watch the plant draw itself as you scroll.</p>
+          <a class="button button--line" href="botanicals.html#lavender">Read the plate</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="band band--tight collection" aria-labelledby="pair-title">
+      <div class="wrap">
+        <div class="section-head section-head--row">
+          <div>
+            <p class="label">Goes well with</p>
+            <h2 id="pair-title">The other two</h2>
+          </div>
+          <a class="link" href="shop.html">See all teas</a>
+        </div>
+        <ul class="products products--two" role="list">
+          <li class="product" data-id="green-tea" data-moment="Morning" data-goal="Focus">
+            <a class="product__photo product__photo--pack product__photo--sage" href="product-green-tea.html">
+              
+              <img src="assets/img/pack-green-tea.webp" width="430" height="690" loading="lazy" decoding="async" alt="A sage green paper pack of Green Tea with a drawn tea sprig on the front.">
+            </a>
+            <p class="label product__moment">Morning · Focus</p>
+            <div class="product__title">
+              <h3 class="product__name"><a href="product-green-tea.html">Green Tea</a></h3>
+              <span class="product__price" data-price-out>₹545</span>
+            </div>
+            <p class="product__note">A clean, refreshing green tea with a naturally smooth, lightly grassy flavour.</p>
+            <div class="product__buy">
+              <label class="size"><span class="visually-hidden">Size</span><select data-variant><option value="green-tea-10" data-price="225">10 g box · ₹225</option><option value="green-tea-40" data-price="545" selected>40 g pack · ₹545</option></select></label>
+              <button class="button button--line" type="button" data-add>Add to basket</button>
+            </div>
+          </li>
+
+          <li class="product" data-id="chamomile-tea" data-moment="Bedtime" data-goal="Sleep">
+            <a class="product__photo product__photo--pack product__photo--kraft" href="product-chamomile-tea.html">
+              <span class="badge">Bestseller</span>
+              <img src="assets/img/pack-chamomile-tea.webp" width="501" height="781" loading="lazy" decoding="async" alt="A kraft paper pack of Chamomile Tea with drawn chamomile flowers climbing the front.">
+            </a>
+            <p class="label product__moment">Bedtime · Sleep</p>
+            <div class="product__title">
+              <h3 class="product__name"><a href="product-chamomile-tea.html">Chamomile Tea</a></h3>
+              <span class="product__price" data-price-out>₹595</span>
+            </div>
+            <p class="product__note">A calming, floral infusion to help you relax and unwind naturally.</p>
+            <div class="product__buy">
+              <label class="size"><span class="visually-hidden">Size</span><select data-variant><option value="chamomile-tea-10" data-price="245">10 g box · ₹245</option><option value="chamomile-tea-40" data-price="595" selected>40 g pack · ₹595</option></select></label>
+              <button class="button button--line" type="button" data-add>Add to basket</button>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="colophon">
+    <div class="wrap colophon__grid">
+      <div class="colophon__brand">
+        <a class="brand" href="index.html" aria-label="The Soothing Mug, home">
+          <svg class="brand__mark" aria-hidden="true"><use href="assets/img/logo.svg#mark"/></svg>
+          <svg class="brand__word" aria-hidden="true"><use href="assets/img/logo.svg#wordmark"/></svg>
+        </a>
+        <p class="colophon__line">Three teas for a calmer day.</p>
+        <p class="colophon__small">Organic chamomile, lavender and green tea, grown in India and packed in paper.</p>
+      </div>
+      <nav class="colophon__col" aria-labelledby="foot-shop">
+        <h3 id="foot-shop">Shop</h3>
+        <a href="product-chamomile-tea.html">Chamomile Tea</a>
+        <a href="product-lavender-tea.html">Lavender Tea</a>
+        <a href="product-green-tea.html">Green Tea</a>
+        <a href="shop.html">All teas</a>
+        <a href="gifting.html">Gifting</a>
+      </nav>
+      <nav class="colophon__col" aria-labelledby="foot-about">
+        <h3 id="foot-about">About</h3>
+        <a href="story.html">Our story</a>
+        <a href="botanicals.html">The botanicals</a>
+        <a href="index.html#ritual">The ritual</a>
+        <a href="index.html#letter">The slow letter</a>
+      </nav>
+      <nav class="colophon__col" aria-labelledby="foot-help">
+        <h3 id="foot-help">Help</h3>
+        <a href="contact.html">Contact us</a>
+        <a href="contact.html#questions">Questions</a>
+        <a href="policies.html#shipping">Shipping</a>
+        <a href="policies.html#returns">Returns</a>
+        <a href="policies.html#privacy">Privacy</a>
+      </nav>
+    </div>
+    <div class="wrap colophon__legal">
+      <p>© 2026 The Soothing Mug</p>
+      <p class="colophon__pay"><span class="label">We accept</span> UPI · Cards · Net banking · Cash on delivery</p>
+    </div>
+  </footer>
+
+  <dialog class="basket" id="basket" aria-labelledby="basket-title">
+    <div class="basket__inner">
+      <div class="basket__head">
+        <h2 id="basket-title">Your basket</h2>
+        <button class="link" id="basket-close" type="button">Close</button>
+      </div>
+
+      <div class="basket__body">
+        <div class="basket__empty" id="basket-empty">
+          <p>Your basket is empty.</p>
+          <p>Not sure where to begin? Chamomile is the one most people start with.</p>
+          <a class="link" href="shop.html" id="basket-browse">Shop the teas</a>
+        </div>
+        <ul class="basket__lines" id="basket-lines" role="list"></ul>
+      </div>
+
+      <div class="basket__foot" id="basket-foot" hidden>
+        <p class="basket__subtotal"><span class="label">Subtotal</span> <strong id="basket-subtotal">₹0</strong></p>
+        <p class="basket__delivery" id="basket-delivery"></p>
+        <button class="button button--wide" id="basket-checkout" type="button">Go to checkout</button>
+        <p class="basket__note" id="basket-note" role="status" hidden>Checkout isn't open yet. <a href="index.html#letter" id="basket-letter">Join the slow letter</a> and we'll tell you the day it opens.</p>
+      </div>
+    </div>
+  </dialog>
+
+  <template id="basket-line">
+    <li class="line">
+      <div class="line__top">
+        <span class="line__name"></span>
+        <span class="line__total"></span>
+      </div>
+      <div class="line__controls">
+        <button class="line__step" type="button" data-step="-1">−</button>
+        <span class="line__count"></span>
+        <button class="line__step" type="button" data-step="1">+</button>
+        <button class="link line__remove" type="button" data-remove>Remove</button>
+      </div>
+    </li>
+  </template>
+
+  <p class="visually-hidden" id="basket-live" role="status"></p>
+
+  <script src="js/main.js" defer></script>
+  <script src="js/product.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | The Soothing Mug</title>
+  <meta name="description" content="Get in touch with The Soothing Mug about an order, a gift or a question about the teas.">
+  <meta name="theme-color" content="#2C3A32">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <div class="notice" aria-label="Announcements">
+    <ul class="notice__list" id="notice">
+      <li>Complimentary delivery on orders above ₹999</li>
+      <li>Three teas, each pack drawn with its plant</li>
+      <li>Questions? We reply within two working days</li>
+    </ul>
+  </div>
+
+  <header class="masthead" data-menu="closed">
+    <div class="wrap masthead__row">
+      <a class="brand" href="index.html" aria-label="The Soothing Mug, home">
+        <svg class="brand__mark" aria-hidden="true"><use href="assets/img/logo.svg#mark"/></svg>
+        <svg class="brand__word" aria-hidden="true"><use href="assets/img/logo.svg#wordmark"/></svg>
+      </a>
+
+      <nav class="menu" id="menu" aria-label="Main">
+        <a href="shop.html">Shop</a>
+        <a href="gifting.html">Gifting</a>
+        <a href="botanicals.html">The botanicals</a>
+        <a href="index.html#ritual">The ritual</a>
+        <a href="story.html">Our story</a>
+      </nav>
+
+      <div class="masthead__tools">
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+        <button class="basket-button" id="basket-open" type="button" aria-haspopup="dialog" aria-label="Open basket, 0 items">
+          <span class="basket-button__word">Basket</span>
+          <svg class="basket-button__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8.5h14l-1 11.5H6L5 8.5Z"/><path d="M9 8.5V7a3 3 0 0 1 6 0v1.5"/></svg>
+          <span class="basket-button__count" id="basket-count">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-head">
+      <div class="wrap">
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span>Contact</span></nav>
+        <h1>Say hello</h1>
+        <p>Orders, gifts, wholesale, or a question about brewing. We reply within two working days, Monday to Friday.</p>
+      </div>
+    </section>
+
+    <section class="band band--tight enquiry" aria-labelledby="contact-title">
+      <div class="wrap enquiry__grid">
+        <div class="range__text">
+          <p class="label">Write to us</p>
+          <h2 id="contact-title">We read every message</h2>
+          <p>Tell us your order number if it is about an order, and the tea you are making if it is about brewing.</p>
+        </div>
+        <form class="form" id="contact-form" novalidate>
+          <div class="form__row">
+            <label>Your name<input type="text" name="name" autocomplete="name" required></label>
+            <label>Email<input type="email" name="email" autocomplete="email" required></label>
+          </div>
+          <label>What is it about<select name="topic"><option>An order</option><option>A gift or bulk order</option><option>Brewing or the teas</option><option>Stocking the teas</option><option>Something else</option></select></label>
+          <label>Your message<textarea name="message" rows="5" required></textarea></label>
+          <button class="button" type="submit">Send the message</button>
+          <p class="form-status" id="contact-status" role="status"></p>
+        </form>
+      </div>
+    </section>
+
+    <section class="band band--cream questions" id="questions" aria-labelledby="questions-title">
+      <div class="wrap">
+        <div class="section-head section-head--center">
+          <h2 id="questions-title">Good things to know</h2>
+        </div>
+        <div class="faq">
+          <details>
+            <summary>Is there any caffeine in these teas?</summary>
+            <p>Chamomile and Lavender are made only from flowers, with no tea leaf, so there is no caffeine in either. Green Tea is real tea leaf and carries some caffeine, a good deal less than a cup of coffee, which is why we suggest it for the morning.</p>
+          </details>
+          <details>
+            <summary>How do I brew loose leaf without a teapot?</summary>
+            <p>Put the leaves or flowers in a strainer or infuser, set it in your mug and pour over the water. Cover the mug with a saucer while it steeps so the aroma stays in. Each pack says how much to use and for how long.</p>
+          </details>
+          <details>
+            <summary>Which size should I start with?</summary>
+            <p>The 10 g box is a taster, enough for a few cups. The 40 g pack is the everyday size and works out cheaper per cup.</p>
+          </details>
+          <details>
+            <summary>Can I drink them cold?</summary>
+            <p>Yes. Brew a cup at double strength, let it cool, then pour it over ice. Green Tea with a slice of lemon is the one we make this way most.</p>
+          </details>
+          <details>
+            <summary>How should I store the tea?</summary>
+            <p>Fold the top of the pack down after each use and keep it somewhere dry and out of direct sunlight. Each pack carries its own best-before date.</p>
+          </details>
+          <details>
+            <summary>Can I drink herbal tea while pregnant or on medication?</summary>
+            <p>Herbs are not right for everyone. If you are pregnant, nursing or taking medication, ask your doctor before drinking herbal teas regularly.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="colophon">
+    <div class="wrap colophon__grid">
+      <div class="colophon__brand">
+        <a class="brand" href="index.html" aria-label="The Soothing Mug, home">
+          <svg class="brand__mark" aria-hidden="true"><use href="assets/img/logo.svg#mark"/></svg>
+          <svg class="brand__word" aria-hidden="true"><use href="assets/img/logo.svg#wordmark"/></svg>
+        </a>
+        <p class="colophon__line">Three teas for a calmer day.</p>
+        <p class="colophon__small">Organic chamomile, lavender and green tea, grown in India and packed in paper.</p>
+      </div>
+      <nav class="colophon__col" aria-labelledby="foot-shop">
+        <h3 id="foot-shop">Shop</h3>
+        <a href="product-chamomile-tea.html">Chamomile Tea</a>
+        <a href="product-lavender-tea.html">Lavender Tea</a>
+        <a href="product-green-tea.html">Green Tea</a>
+        <a href="shop.html">All teas</a>
+        <a href="gifting.html">Gifting</a>
+      </nav>
+      <nav class="colophon__col" aria-labelledby="foot-about">
+        <h3 id="foot-about">About</h3>
+        <a href="story.html">Our story</a>
+        <a href="botanicals.html">The botanicals</a>
+        <a href="index.html#ritual">The ritual</a>
+        <a href="index.html#letter">The slow letter</a>
+      </nav>
+      <nav class="colophon__col" aria-labelledby="foot-help">
+        <h3 id="foot-help">Help</h3>
+        <a href="contact.html">Contact us</a>
+        <a href="contact.html#questions">Questions</a>
+        <a href="policies.html#shipping">Shipping</a>
+        <a href="policies.html#returns">Returns</a>
+        <a href="policies.html#privacy">Privacy</a>
+      </nav>
+    </div>
+    <div class="wrap colophon__legal">
+      <p>© 2026 The Soothing Mug</p>
+      <p class="colophon__pay"><span class="label">We accept</span> UPI · Cards · Net banking · Cash on delivery</p>
+    </div>
+  </footer>
+
+  <dialog class="basket" id="basket" aria-labelledby="basket-title">
+    <div class="basket__inner">
+      <div class="basket__head">
+        <h2 id="basket-title">Your basket</h2>
+        <button class="link" id="basket-close" type="button">Close</button>
+      </div>
+
+      <div class="basket__body">
+        <div class="basket__empty" id="basket-empty">
+          <p>Your basket is empty.</p>
+          <p>Not sure where to begin? Chamomile is the one most people start with.</p>
+          <a class="link" href="shop.html" id="basket-browse">Shop the teas</a>
+        </div>
+        <ul class="basket__lines" id="basket-lines" role="list"></ul>
+      </div>
+
+      <div class="basket__foot" id="basket-foot" hidden>
+        <p class="basket__subtotal"><span class="label">Subtotal</span> <strong id="basket-subtotal">₹0</strong></p>
+        <p class="basket__delivery" id="basket-delivery"></p>
+        <button class="button button--wide" id="basket-checkout" type="button">Go to checkout</button>
+        <p class="basket__note" id="basket-note" role="status" hidden>Checkout isn't open yet. <a href="index.html#letter" id="basket-letter">Join the slow letter</a> and we'll tell you the day it opens.</p>
+      </div>
+    </div>
+  </dialog>
+
+  <template id="basket-line">
+    <li class="line">
+      <div class="line__top">
+        <span class="line__name"></span>
+        <span class="line__total"></span>
+      </div>
+      <div class="line__controls">
+        <button class="line__step" type="button" data-step="-1">−</button>
+        <span class="line__count"></span>
+        <button class="line__step" type="button" data-step="1">+</button>
+        <button class="link line__remove" type="button" data-remove>Remove</button>
+      </div>
+    </li>
+  </template>
+
+  <p class="visually-hidden" id="basket-live" role="status"></p>
+
+  <script src="js/main.js" defer></script>
+  <script src="js/forms.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Policies | The Soothing Mug</title>
+  <meta name="description" content="Shipping, returns and privacy at The Soothing Mug.">
+  <meta name="theme-color" content="#2C3A32">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <div class="notice" aria-label="Announcements">
+    <ul class="notice__list" id="notice">
+      <li>Complimentary delivery on orders above ₹999</li>
+      <li>Three teas, each pack drawn with its plant</li>
+      <li>Questions? We reply within two working days</li>
+    </ul>
+  </div>
+
+  <header class="masthead" data-menu="closed">
+    <div class="wrap masthead__row">
+      <a class="brand" href="index.html" aria-label="The Soothing Mug, home">
+        <svg class="brand__mark" aria-hidden="true"><use href="assets/img/logo.svg#mark"/></svg>
+        <svg class="brand__word" aria-hidden="true"><use href="assets/img/logo.svg#wordmark"/></svg>
+      </a>
+
+      <nav class="menu" id="menu" aria-label="Main">
+        <a href="shop.html">Shop</a>
+        <a href="gifting.html">Gifting</a>
+        <a href="botanicals.html">The botanicals</a>
+        <a href="index.html#ritual">The ritual</a>
+        <a href="story.html">Our story</a>
+      </nav>
+
+      <div class="masthead__tools">
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+        <button class="basket-button" id="basket-open" type="button" aria-haspopup="dialog" aria-label="Open basket, 0 items">
+          <span class="basket-button__word">Basket</span>
+          <svg class="basket-button__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8.5h14l-1 11.5H6L5 8.5Z"/><path d="M9 8.5V7a3 3 0 0 1 6 0v1.5"/></svg>
+          <span class="basket-button__count" id="basket-count">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-head">
+      <div class="wrap">
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span>Policies</span></nav>
+        <h1>The small print</h1>
+        <p>Written to be read. If anything here is unclear, <a href="contact.html">ask us</a>.</p>
+      </div>
+    </section>
+
+    <section class="band band--tight prose">
+      <div class="wrap prose__inner">
+        <h2 id="shipping">Shipping</h2>
+        <p>Orders are dispatched within two working days and usually arrive within four to seven working days anywhere in India. Delivery is complimentary on orders above ₹999; below that the charge is shown at checkout before you pay. We will email you a tracking link when the parcel leaves us.</p>
+        <h2 id="returns">Returns and replacements</h2>
+        <p>Tea is food, so we cannot take back a pack once it has been opened. If a parcel arrives damaged, or the wrong tea arrives, write to us within seven days with a photograph and we will send a replacement or refund you in full.</p>
+        <h2 id="cancellations">Cancellations</h2>
+        <p>You can cancel an order up to the moment it is dispatched. Write to us with the order number and we will refund you to the same payment method.</p>
+        <h2 id="privacy">Privacy</h2>
+        <p>We keep your name, address and email only to deliver your order and, if you ask for it, to send the monthly letter. We do not sell or share your details with anyone, and you can ask us to delete them at any time.</p>
+        <p class="prose__note">These policies are a draft and take effect when checkout opens.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="colophon">
+    <div class="wrap colophon__grid">
+      <div class="colophon__brand">
+        <a class="brand" href="index.html" aria-label="The Soothing Mug, home">
+          <svg class="brand__mark" aria-hidden="true"><use href="assets/img/logo.svg#mark"/></svg>
+          <svg class="brand__word" aria-hidden="true"><use href="assets/img/logo.svg#wordmark"/></svg>
+        </a>
+        <p class="colophon__line">Three teas for a calmer day.</p>
+        <p class="colophon__small">Organic chamomile, lavender and green tea, grown in India and packed in paper.</p>
+      </div>
+      <nav class="colophon__col" aria-labelledby="foot-shop">
+        <h3 id="foot-shop">Shop</h3>
+        <a href="product-chamomile-tea.html">Chamomile Tea</a>
+        <a href="product-lavender-tea.html">Lavender Tea</a>
+        <a href="product-green-tea.html">Green Tea</a>
+        <a href="shop.html">All teas</a>
+        <a href="gifting.html">Gifting</a>
+      </nav>
+      <nav class="colophon__col" aria-labelledby="foot-about">
+        <h3 id="foot-about">About</h3>
+        <a href="story.html">Our story</a>
+        <a href="botanicals.html">The botanicals</a>
+        <a href="index.html#ritual">The ritual</a>
+        <a href="index.html#letter">The slow letter</a>
+      </nav>
+      <nav class="colophon__col" aria-labelledby="foot-help">
+        <h3 id="foot-help">Help</h3>
+        <a href="contact.html">Contact us</a>
+        <a href="contact.html#questions">Questions</a>
+        <a href="policies.html#shipping">Shipping</a>
+        <a href="policies.html#returns">Returns</a>
+        <a href="policies.html#privacy">Privacy</a>
+      </nav>
+    </div>
+    <div class="wrap colophon__legal">
+      <p>© 2026 The Soothing Mug</p>
+      <p class="colophon__pay"><span class="label">We accept</span> UPI · Cards · Net banking · Cash on delivery</p>
+    </div>
+  </footer>
+
+  <dialog class="basket" id="basket" aria-labelledby="basket-title">
+    <div class="basket__inner">
+      <div class="basket__head">
+        <h2 id="basket-title">Your basket</h2>
+        <button class="link" id="basket-close" type="button">Close</button>
+      </div>
+
+      <div class="basket__body">
+        <div class="basket__empty" id="basket-empty">
+          <p>Your basket is empty.</p>
+          <p>Not sure where to begin? Chamomile is the one most people start with.</p>
+          <a class="link" href="shop.html" id="basket-browse">Shop the teas</a>
+        </div>
+        <ul class="basket__lines" id="basket-lines" role="list"></ul>
+      </div>
+
+      <div class="basket__foot" id="basket-foot" hidden>
+        <p class="basket__subtotal"><span class="label">Subtotal</span> <strong id="basket-subtotal">₹0</strong></p>
+        <p class="basket__delivery" id="basket-delivery"></p>
+        <button class="button button--wide" id="basket-checkout" type="button">Go to checkout</button>
+        <p class="basket__note" id="basket-note" role="status" hidden>Checkout isn't open yet. <a href="index.html#letter" id="basket-letter">Join the slow letter</a> and we'll tell you the day it opens.</p>
+      </div>
+    </div>
+  </dialog>
+
+  <template id="basket-line">
+    <li class="line">
+      <div class="line__top">
+        <span class="line__name"></span>
+        <span class="line__total"></span>
+      </div>
+      <div class="line__controls">
+        <button class="line__step" type="button" data-step="-1">−</button>
+        <span class="line__count"></span>
+        <button class="line__step" type="button" data-step="1">+</button>
+        <button class="link line__remove" type="button" data-remove>Remove</button>
+      </div>
+    </li>
+  </template>
+
+  <p class="visually-hidden" id="basket-live" role="status"></p>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
